@@ -2,7 +2,7 @@
   "checked": "2026-12-14",
   "apps": {
     "wardrobe": "ok",
-    "bet-ledger": "ok",
+    "bet-ledger": "warn",
     "redline": "ok"
   }
 }
